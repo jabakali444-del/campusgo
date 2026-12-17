@@ -2,6 +2,18 @@
 
 CampusGo is a React Native and Expo mobile prototype for Université Antonine. It lets students and staff browse campus stores, order food and supplies, submit printing jobs, and arrange simulated delivery to campus locations.
 
+## App screenshots
+
+| Browse campus stores | Customize an item |
+| --- | --- |
+| <img src="docs/01-browse.webp" alt="CampusGo home and campus store list" width="240"> | <img src="docs/02-customize.webp" alt="Product options for size, extras, and quantity" width="240"> |
+
+| Schedule and pay | Track your order |
+| --- | --- |
+| <img src="docs/03-checkout.webp" alt="Checkout with a class break, payment options, and order total" width="240"> | <img src="docs/04-tracking.webp" alt="Order tracking with simulated delivery progress" width="240"> |
+
+Screenshots show different orders from the CampusGo demo.
+
 ## Current capabilities
 
 - Local account registration with name, `@ua.edu.lb` email, faculty, phone, password, and a 9-digit numeric university ID.
