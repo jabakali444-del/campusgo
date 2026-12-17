@@ -1,0 +1,371 @@
+{
+  "stores": [
+    {
+      "id": "cafeteria",
+      "name": "Campus Cafeteria",
+      "category": "Food",
+      "description": "Fresh meals and sandwiches",
+      "preparationMinutes": 12,
+      "open": "07:00",
+      "close": "17:00"
+    },
+    {
+      "id": "coffee",
+      "name": "Coffee Corner",
+      "category": "Drinks",
+      "description": "Coffee, tea and quick snacks",
+      "preparationMinutes": 7,
+      "open": "07:00",
+      "close": "17:00"
+    },
+    {
+      "id": "bookstore",
+      "name": "Bookstore & Stationery",
+      "category": "Stationery",
+      "description": "Everything for class",
+      "preparationMinutes": 8,
+      "open": "08:00",
+      "close": "17:00"
+    },
+    {
+      "id": "printing",
+      "name": "Printing Office",
+      "category": "Printing",
+      "description": "Print and bind documents",
+      "preparationMinutes": 15,
+      "open": "08:00",
+      "close": "16:30"
+    }
+  ],
+  "products": [
+    {
+      "id": "f1",
+      "storeId": "cafeteria",
+      "name": "Turkey Sandwich",
+      "image": "turkey-sandwich",
+      "category": "Sandwiches",
+      "price": 3.5,
+      "inStock": true
+    },
+    {
+      "id": "f2",
+      "storeId": "cafeteria",
+      "name": "Chicken Wrap",
+      "image": "chicken-wrap",
+      "category": "Sandwiches",
+      "price": 4.5,
+      "inStock": true
+    },
+    {
+      "id": "f3",
+      "storeId": "cafeteria",
+      "name": "Cheese Manoushe",
+      "image": "cheese-manoushe",
+      "category": "Bakery",
+      "price": 2.5,
+      "inStock": true
+    },
+    {
+      "id": "f4",
+      "storeId": "cafeteria",
+      "name": "Zaatar Manoushe",
+      "image": "zaatar-manoushe",
+      "category": "Bakery",
+      "price": 2,
+      "inStock": true
+    },
+    {
+      "id": "f5",
+      "storeId": "cafeteria",
+      "name": "Caesar Salad",
+      "image": "caesar-salad",
+      "category": "Salads",
+      "price": 5.5,
+      "inStock": true
+    },
+    {
+      "id": "f6",
+      "storeId": "cafeteria",
+      "name": "Chicken Burger",
+      "image": "chicken-burger",
+      "category": "Meals",
+      "price": 5,
+      "inStock": true
+    },
+    {
+      "id": "f7",
+      "storeId": "cafeteria",
+      "name": "French Fries",
+      "image": "cafe-snacks",
+      "category": "Sides",
+      "price": 2,
+      "inStock": false
+    },
+    {
+      "id": "f8",
+      "storeId": "cafeteria",
+      "name": "Water",
+      "image": "water",
+      "category": "Drinks",
+      "price": 0.75,
+      "inStock": true
+    },
+    {
+      "id": "c1",
+      "storeId": "coffee",
+      "name": "Espresso",
+      "image": "espresso",
+      "category": "Hot Drinks",
+      "price": 1.5,
+      "inStock": true
+    },
+    {
+      "id": "c2",
+      "storeId": "coffee",
+      "name": "Americano",
+      "image": "americano",
+      "category": "Hot Drinks",
+      "price": 2,
+      "inStock": true
+    },
+    {
+      "id": "c3",
+      "storeId": "coffee",
+      "name": "Cappuccino",
+      "image": "cappuccino",
+      "category": "Hot Drinks",
+      "price": 2.75,
+      "inStock": true
+    },
+    {
+      "id": "c4",
+      "storeId": "coffee",
+      "name": "Latte",
+      "image": "latte",
+      "category": "Hot Drinks",
+      "price": 3,
+      "inStock": true
+    },
+    {
+      "id": "c5",
+      "storeId": "coffee",
+      "name": "Iced Coffee",
+      "image": "iced-coffee",
+      "category": "Cold Drinks",
+      "price": 3.25,
+      "inStock": true
+    },
+    {
+      "id": "c6",
+      "storeId": "coffee",
+      "name": "Mint Tea",
+      "image": "mint-tea",
+      "category": "Hot Drinks",
+      "price": 1.5,
+      "inStock": true
+    },
+    {
+      "id": "c7",
+      "storeId": "coffee",
+      "name": "Brownie",
+      "image": "brownie",
+      "category": "Snacks",
+      "price": 2.25,
+      "inStock": true
+    },
+    {
+      "id": "c8",
+      "storeId": "coffee",
+      "name": "Croissant",
+      "image": "croissant",
+      "category": "Snacks",
+      "price": 2,
+      "inStock": false
+    },
+    {
+      "id": "b1",
+      "storeId": "bookstore",
+      "name": "A4 Notebook",
+      "image": "notebook-a4",
+      "category": "Notebooks",
+      "price": 3,
+      "inStock": true
+    },
+    {
+      "id": "b2",
+      "storeId": "bookstore",
+      "name": "A5 Notebook",
+      "image": "notebook-a5",
+      "category": "Notebooks",
+      "price": 2,
+      "inStock": true
+    },
+    {
+      "id": "b3",
+      "storeId": "bookstore",
+      "name": "Blue Pen",
+      "image": "blue-pen",
+      "category": "Pens",
+      "price": 0.75,
+      "inStock": true
+    },
+    {
+      "id": "b4",
+      "storeId": "bookstore",
+      "name": "Black Pen",
+      "image": "black-pen",
+      "category": "Pens",
+      "price": 0.75,
+      "inStock": true
+    },
+    {
+      "id": "b5",
+      "storeId": "bookstore",
+      "name": "Highlighter Pack",
+      "image": "highlighters",
+      "category": "Supplies",
+      "price": 3.5,
+      "inStock": true
+    },
+    {
+      "id": "b6",
+      "storeId": "bookstore",
+      "name": "Sticky Notes",
+      "image": "sticky-notes",
+      "category": "Supplies",
+      "price": 1.5,
+      "inStock": true
+    },
+    {
+      "id": "b7",
+      "storeId": "bookstore",
+      "name": "Graph Paper",
+      "image": "graph-paper",
+      "category": "Paper",
+      "price": 2.5,
+      "inStock": true
+    },
+    {
+      "id": "b8",
+      "storeId": "bookstore",
+      "name": "A4 Paper Pack",
+      "image": "a4-paper-pack",
+      "category": "Paper",
+      "price": 4,
+      "inStock": true
+    },
+    {
+      "id": "b9",
+      "storeId": "bookstore",
+      "name": "Pencil Set",
+      "image": "pencil-set",
+      "category": "Pens",
+      "price": 2.25,
+      "inStock": true
+    }
+  ],
+  "buildings": [
+    {
+      "id": "a",
+      "name": "Building A",
+      "floors": 3
+    },
+    {
+      "id": "b",
+      "name": "Building B",
+      "floors": 4
+    },
+    {
+      "id": "c",
+      "name": "Building C",
+      "floors": 3
+    },
+    {
+      "id": "d",
+      "name": "Building D",
+      "floors": 4
+    },
+    {
+      "id": "e",
+      "name": "Building E",
+      "floors": 2
+    },
+    {
+      "id": "f",
+      "name": "Building F",
+      "floors": 3
+    }
+  ],
+  "deliveryBuildings": [
+    {
+      "id": "a",
+      "name": "Building A",
+      "floors": 3
+    },
+    {
+      "id": "b",
+      "name": "Building B",
+      "floors": 4
+    },
+    {
+      "id": "c",
+      "name": "Building C",
+      "floors": 3
+    },
+    {
+      "id": "d",
+      "name": "Building D",
+      "floors": 4
+    },
+    {
+      "id": "e",
+      "name": "Building E",
+      "floors": 2
+    },
+    {
+      "id": "f",
+      "name": "Building F",
+      "floors": 3
+    }
+  ],
+  "deliverySlots": [
+    {
+      "id": "slot1",
+      "start": "09:45",
+      "end": "10:00"
+    },
+    {
+      "id": "slot2",
+      "start": "11:15",
+      "end": "11:30"
+    },
+    {
+      "id": "slot3",
+      "start": "12:45",
+      "end": "13:00"
+    },
+    {
+      "id": "slot4",
+      "start": "14:15",
+      "end": "15:30"
+    },
+    {
+      "id": "slot5",
+      "start": "16:30",
+      "end": "16:45"
+    }
+  ],
+  "printingPrices": {
+    "bwPerPage": 0.05,
+    "colorPerPage": 0.25,
+    "spiralBinding": 1.5,
+    "stapleBinding": 0.1
+  },
+  "delivery": {
+    "minimumSubtotal": 2,
+    "freeDeliveryAbove": 10,
+    "fee": 0.5,
+    "estimatedTravelMinutes": 5,
+    "safetyBufferMinutes": 2
+  }
+}
